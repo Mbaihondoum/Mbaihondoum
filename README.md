@@ -1,4 +1,4 @@
-# 👋 Bonjour, je suis Mbaaihondoum Francis
+# 👋 Bonjour, je suis Mbaihondoum Francis
 
 **Ingénieur Informaticien & Développeur full stack** | 3 ans d’expérience | Passionné par les APIs, microservices, Data & IA.
 
